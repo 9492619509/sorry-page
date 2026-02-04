@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorry</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffafbd, #ffc3a0);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: #ff4d6d;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Sorry 😐</h2>
+    <p>NADHE TAPPU MOTTAM</p>
+    <button onclick="openFunnyAnger()">Accept Sorry</button>
+</div>
+
+<script>
+function openFunnyAnger() {
+    let win = window.open("", "funny", "width=450,height=450");
+
+    win.document.write(`
+        <html>
+        <head>
+            <title>why</title>
+            <style>
+                body {
+                    background: linear-gradient(to bottom, #ffc3a0, #ffafbd);
+                    font-family: Arial, sans-serif;
+                    text-align: center;
+                    overflow: hidden;
+                }
+                .word {
+                    font-size: 20px;
+                    margin: 5px;
+                    display: inline-block;
+                    color: #333;
+                }
+            </style>
+        </head>
+        <body>
+            <h3>stop looking</h3>
+            <div id="area"></div>
+
+            <script>
+                let size = 16;
+                let angle = 0;
+
+                setInterval(() => {
+                    size += 2;
+                    angle += 15;
+
+                    let span = document.createElement("span");
+                    span.className = "word";
+                    span.style.fontSize = size + "px";
+                    span.style.transform = "rotate(" + angle + "deg)";
+                    span.innerText = "pove";
+
+                    document.getElementById("area").appendChild(span);
+
+                    if (size > 60) size = 16;
+                }, 400);
+            <\/script>
+        </body>
+        </html>
+    `);
+}
+</script>
+
+</body>
+</html>
